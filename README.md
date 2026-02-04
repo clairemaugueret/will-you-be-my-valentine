@@ -43,7 +43,7 @@ will-you-be-my-valentine/
 
 ## 🚀 Déploiement
 
-Le site est déployé sur : **[À compléter avec ton URL]**
+Le site est déployé sur : **[will-you-be-my-valentine-ten-delta.vercel.app](https://will-you-be-my-valentine-ten-delta.vercel.app/)**
 
 ### Déployer localement
 
