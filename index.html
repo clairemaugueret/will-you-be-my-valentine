@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ouvre-moi</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💌</text></svg>"
+    />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,600&family=Tenor+Sans&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Floating hearts background -->
+    <div class="hearts-bg" id="heartsBg"></div>
+
+    <!-- Confetti container -->
+    <div class="confetti-container" id="confettiContainer"></div>
+
+    <!-- Main card -->
+    <div class="card">
+      <button
+        class="btn-close hidden"
+        id="btnClose"
+        onclick="goBack()"
+        title="Retour"
+      >
+        ✕
+      </button>
+
+      <!-- Question screen -->
+      <div class="question-screen" id="questionScreen">
+        <h1>
+          <span class="name" id="recipientName">Toi,</span>
+          veux-tu être <span id="valentineLabel">mon/ma Valentin·e</span> ?
+        </h1>
+        <span class="hearts-emoji">💕</span>
+        <div class="buttons" id="buttonsContainer">
+          <button class="btn-yes" id="btnYes" onclick="sayYes()">OUI</button>
+          <div class="btn-no-wrapper" id="btnNoWrapper">
+            <button class="btn-no" id="btnNo">NON</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Celebration screen -->
+      <div class="celebration-screen" id="celebrationScreen">
+        <div class="yay-line">
+          <span class="yay-hearts">💖</span>
+          <span class="yay">YAY !!!</span>
+          <span class="yay-hearts">💖</span>
+        </div>
+        <p class="subtitle">Bonne décision.</p>
+        <div class="gif-container">
+          <img src="assets/yay.gif" alt="Celebration GIF" />
+        </div>
+        <p class="subtitle-bottom">
+          Mon cœur le savait déjà… pas de retour possible 😘
+        </p>
+        <p class="love-msg">Je t'aime ❤️</p>
+      </div>
+    </div>
+
+    <div class="copyright">©CLAIRE, 2026</div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+  </body>
+</html>
