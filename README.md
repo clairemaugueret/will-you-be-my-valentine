@@ -106,7 +106,9 @@ Tu peux aussi modifier directement dans `index.html` :
 
 ## 📄 Licence
 
-Projet personnel - © Claire Mauguéret, 2026
+Le code de ce projet est distribué sous licence MIT : voir le fichier [LICENSE](LICENSE).
+
+Le GIF `assets/yay.gif` ne fait pas partie de cette licence : il provient d'une source tierce et reste la propriété de ses ayants droit.
 
 ---
 
